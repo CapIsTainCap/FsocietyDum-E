@@ -1,0 +1,40 @@
+.features {
+  /*background: linear-gradient(135deg, #000000,#2a2a3a);*/
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.95), rgba(0, 0, 0, 0.9), rgba(0,0,0,0)),url("../assets/roboticBackground.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+  padding: 80px 32px;
+  position: relative;
+}
+
+.features-content {
+  max-width: 1000px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.features-title {
+  font-size: 2.2rem;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.features-list {
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  text-align: left;
+}
+
+.features-list li {
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+.feature-bold {
+  font-weight: 700;
+  color: #ffffff;
+}

@@ -1,0 +1,64 @@
+/* Navbar container */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: white;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* Flex wrapper */
+.navbar-content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 32px;
+}
+
+/* Left section */
+.navbar-left .team-name {
+  font-family: monospace;
+  font-size: 2rem;
+  font-weight: bold;
+  color: black;
+  text-decoration: none;
+}
+
+/* Right links */
+.navbar-right {
+    display: flex;
+    align-items: center;
+    gap: 28px; /* spacing between items */
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+.navbar-right a {
+  color: #333;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.navbar-right a:hover {
+  color: black;
+}
+
+/* Special button */
+.try-btn {
+  background: black;
+  color: white !important;
+  padding: 10px 20px;
+  border-radius: 9999px; /* pill */
+  transition: 300ms !important;
+}
+
+.try-btn:hover {
+    opacity: 0.7;
+    transition: 300ms;
+}
+
+@media screen and (max-width: 768px) {
+  .navbar-right a:not(.try-btn) {
+    display: none;
+  }
+}

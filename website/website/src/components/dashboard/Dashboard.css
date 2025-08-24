@@ -1,0 +1,37 @@
+.dashboard-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  padding: 20px;
+  height: 100vh;
+  background: #f0f2f5;
+  gap: 20px;
+}
+
+.dashboard {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 20px;
+}
+
+.model-slider {
+  display: flex;
+  gap: 1rem;
+}
+
+
+.mode-controls {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 20px;
+  padding: 20px;
+  margin: 20px auto; /* spacing from above elements */
+  
+  background: #ffffff;   /* same card feel */
+  border-radius: 12px;   /* soft corners */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1); /* subtle shadow */
+  
+  width: 60%;  /* keep it neat, not full width */
+}

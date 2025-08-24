@@ -1,0 +1,28 @@
+.slider-controls {
+  background: #f9fafb;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  min-width: 280px;
+}
+
+.slider-controls h2 {
+  font-size: 1.25rem;
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.slider-group {
+  margin-bottom: 16px;
+}
+
+.slider-group label {
+  display: block;
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+
+.slider-group input[type="range"] {
+  width: 100%;
+}
+    

@@ -1,0 +1,43 @@
+.contact {
+  background: #fafafa;
+  padding: 60px 20px;
+  text-align: center;
+  font-family: 'Montserrat', sans-serif;
+  border-top: 2px solid #e5e5e5;
+}
+
+.contact-content {
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.contact-title {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 16px;
+  color: #111;
+}
+
+.contact-subtext {
+  font-size: 1.1rem;
+  font-weight: 300;
+  color: #444;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.contact-btn {
+  background: black;
+  color: white;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 9999px;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.contact-btn:hover {
+  background: #333;
+  transform: scale(1.05);
+}

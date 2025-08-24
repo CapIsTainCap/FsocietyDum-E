@@ -1,0 +1,7 @@
+.robotic-model-container {
+  width: 100%;
+  height: 500px; /* you can tweak */
+  background-color: #111; /* dark bg to make model pop */
+  border-radius: 8px;
+  overflow: hidden;
+}
